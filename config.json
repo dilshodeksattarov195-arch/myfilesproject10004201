@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "productealidate",
+        "uuid": 24248172,
+        "checksum": "sdrw2"
+    },
+    "settings": {
+        "retries": 2,
+        "enabled": true,
+        "mode": "staging"
+    }
+}
